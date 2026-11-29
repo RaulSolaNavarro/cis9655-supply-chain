@@ -221,153 +221,181 @@
   /* Backup tag in the manifest */
   .manifest .backup { color: var(--orange); border: 1px solid var(--orange); padding: 2px 8px; margin-right: 12px; }
   .gloss { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 22px; }
+
+  /* ================= 4-slide visual-first deck (text sized for a classroom projector) ================= */
+  .reveal .slides section.v { font-size: 32px; }
+  .v .stage { top: 78px; bottom: 70px; }
+  .v .ttl { font-size: 44px; font-weight: 800; letter-spacing: -0.015em; line-height: 1.1; margin: 0 0 16px; }
+  .v .ttl em { font-style: normal; color: var(--orange); }
+  .v .rowlab { font-family: var(--mono); font-size: 22px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+  .v .card { position: relative; background: var(--navy-2); border: 1px solid var(--rule); border-top: 4px solid var(--teal); padding: 12px 18px 12px; }
+  .v .card.hot { border-top-color: var(--orange); background: linear-gradient(180deg, var(--orange-soft), var(--navy-2) 70%); }
+  .v .card .a { font-size: 34px; font-weight: 800; line-height: 1.1; color: var(--ink); }
+  .v .card .b { font-size: 26px; line-height: 1.2; color: #c9d6e2; margin-top: 4px; }
+  .v .card .b.t { font-family: var(--mono); font-size: 22px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal); font-weight: 700; }
+  .v .card.hot .b.t { color: var(--orange); }
+
+  /* slide 1 */
+  .v1 .bars2 { display: grid; gap: 10px; margin-bottom: 8px; }
+  .v1 .brow { display: grid; grid-template-columns: 200px 1fr; align-items: center; gap: 18px; }
+  .v1 .brow .l { font-family: var(--mono); font-size: 26px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+  .v1 .brow.hot .l { color: var(--orange); }
+  .v1 .track { position: relative; height: 62px; background: transparent; border: none; }
+  .v1 .bar { position: absolute; left: 0; top: 0; bottom: 0; background: var(--teal); display: flex; align-items: center; justify-content: flex-end; padding-right: 16px; font-size: 48px; font-weight: 800; color: var(--navy); }
+  .v1 .brow.hot .bar { background: var(--orange); }
+  .v1 .one { position: absolute; top: -6px; bottom: -6px; border-left: 3px dashed var(--ink); opacity: 0.75; }
+  .v1 .note { font-size: 24px; color: var(--muted); margin: 0 0 0 218px; line-height: 1.2; }
+  .v1 .q { font-size: 46px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; margin: 20px 0 6px; }
+  .v1 .q span { color: var(--orange); }
+  .v1 .sub { font-size: 30px; color: var(--teal); margin: 0 0 20px; }
+  .v1 .chips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .v1 .chips .card { padding: 10px 16px 12px; }
+  .v1 .chips .a { font-size: 34px; }
+
+  /* slide 2 */
+  .v2 .three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .v2 .down { text-align: center; color: var(--teal); font-size: 22px; line-height: 20px; height: 20px; margin: 2px 0; }
+  .v2 .steps { display: grid; grid-template-columns: 1fr 26px 1fr 26px 1fr 26px 1fr; align-items: stretch; }
+  .v2 .steps .arr { display: flex; align-items: center; justify-content: center; color: var(--orange); font-size: 26px; font-weight: 800; }
+  .v2 .steps .card { border-top-color: var(--orange); padding: 10px 16px 12px; }
+  .v2 .steps .card .n { font-family: var(--mono); font-size: 22px; font-weight: 700; color: var(--orange); letter-spacing: 0.1em; }
+  .v2 .steps .card .a { font-size: 30px; font-weight: 700; }
+  .v2 .terms { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .v2 .terms .card .a { font-size: 30px; }
+  .v2 .caution { margin-top: 16px; display: flex; align-items: center; gap: 16px; border-left: 8px solid var(--orange); background: var(--orange-soft); padding: 10px 20px; font-size: 36px; font-weight: 800; line-height: 1.15; }
+  .v2 .caution svg { flex: none; width: 46px; height: 46px; }
+
+  /* slide 3 */
+  .v3 .grid { display: grid; grid-template-columns: 600px 1fr; gap: 30px; align-items: center; }
+  .v3 .map { display: block; width: 100%; height: auto; box-sizing: border-box; background: #fcfcfb; border: 1px solid var(--rule); border-top: 4px solid var(--teal); padding: 6px; }
+  .v3 svg.tl { width: 100%; height: auto; display: block; }
+  .v3 .key { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 12px; font-size: 26px; }
+  .v3 .cap { font-size: 26px; color: var(--muted); border-left: 4px solid var(--orange); padding: 2px 0 2px 14px; margin: 16px 0 0; line-height: 1.2; }
+
+  /* slide 4 */
+  .v4 .lab { font-family: var(--mono); font-size: 22px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--orange); margin: 0 0 6px; }
+  .v4 .ans { font-size: 52px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; margin: 0 0 22px; }
+  .v4 .ans span { color: var(--orange); }
+  .v4 .lims { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 14px; }
+  .v4 .lim { display: grid; grid-template-columns: 60px 1fr; gap: 14px; align-items: center; background: var(--navy-2); border: 1px solid var(--rule); border-left: 4px solid var(--orange); padding: 10px 16px; font-size: 30px; font-weight: 700; line-height: 1.12; }
+  .v4 .lim svg { width: 56px; height: 56px; }
+  .v4 .small { font-size: 26px; color: var(--muted); margin: 0 0 18px; line-height: 1.25; }
+  .v4 .small b { color: var(--ink); }
+  .v4 .end { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+  .v4 .thanks { font-size: 52px; font-weight: 800; line-height: 1.05; margin: 0; }
+  .v4 .thanks span { color: var(--orange); }
+  .v4 .qrs { display: flex; gap: 22px; }
+  .v4 .qr { text-align: center; }
+  .v4 .qr .box2 { width: 156px; height: 156px; background: #fcfcfb; padding: 0; border: 1px solid var(--rule); }
+  .v4 .qr svg { width: 100%; height: 100%; display: block; }
+  .v4 .qr div.t { font-family: var(--mono); font-size: 22px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal); margin-top: 6px; }
 </style>
 </head>
 <body>
 <div class="reveal">
 <div class="slides">
 
-<!-- ======================= 01 TITLE ======================= -->
-<section class="title">
-  <svg class="bg-motif" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <defs>
-      <pattern id="ribs" width="8" height="10" patternUnits="userSpaceOnUse"><path d="M4 0v10" stroke="#e9eff5" stroke-width="1.4"/></pattern>
-    </defs>
-    <g fill="none" stroke="#0ea5a3" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round">
-      <path d="M-40 250 C 300 80, 700 90, 1320 230"/>
-      <path d="M-40 330 C 380 200, 820 230, 1320 360"/>
-      <path d="M-40 150 C 260 40, 980 10, 1320 120"/>
-    </g>
-    <g stroke="#e9eff5" stroke-width="2">
-      <g fill="#0ea5a3"><rect x="760" y="560" width="120" height="56"/><rect x="890" y="560" width="120" height="56"/><rect x="1020" y="560" width="120" height="56"/><rect x="1150" y="560" width="120" height="56"/></g>
-      <g fill="#ff6b35"><rect x="825" y="498" width="120" height="56"/><rect x="955" y="498" width="120" height="56"/><rect x="1085" y="498" width="120" height="56"/></g>
-      <g fill="#0ea5a3"><rect x="890" y="436" width="120" height="56"/><rect x="1150" y="436" width="120" height="56"/></g>
-      <g fill="url(#ribs)" stroke="none" opacity=".5"><rect x="770" y="566" width="500" height="44"/><rect x="835" y="504" width="370" height="44"/></g>
-    </g>
-    <g fill="none" stroke="#e9eff5" stroke-width="5">
-      <path d="M700 616 V300 M780 616 V300 M660 300 H1180 M700 360 H780 M700 300 L780 360 M780 300 L700 360"/>
-      <path d="M1000 300 V380 M985 380 H1015"/>
-    </g>
-  </svg>
-  <div class="manifest"><span class="no">01 / 06</span><span>CIS-9655 · FINAL</span></div>
-  <div class="hero">
-    <h1>Global Supply Chain <span>Resilience</span></h1>
-    <div class="crew" style="margin-top:1.1em"><span>Jason Braverman</span><span>Paven Oommen</span><span>Supriya Singh</span><span>Raul Sola Navarro</span></div>
-    <p class="course" style="margin:1.2em 0 0.9em">CIS-9655 Data Visualization · Prof. Lisa Santa-Coloma · Fall 2026</p>
-  </div>
-  <aside class="notes">
-    <p>RAUL (about 7s): "Good morning. We are Jason, Paven, Supriya, and Raul, and our project is on global supply chain resilience."</p>
-  </aside>
-</section>
 
-<!-- ======================= 02 BUSINESS QUESTION ======================= -->
-<section class="data">
-  <div class="manifest"><span class="no">02 / 06</span><span>THE-QUESTION</span></div>
+<!-- ======================= 01 THE QUESTION ======================= -->
+<section class="data v v1">
+  <div class="manifest"><span class="no">01 / 04</span><span>CIS-9655 · FINAL · PROF. SANTA-COLOMA</span></div>
   <div class="stage">
-    <p class="question" style="font-size:1.6em; margin-bottom:0.3em; max-width:30em">Is the supply-chain crisis <span>actually over?</span></p>
-    <div class="cols-3" style="margin-bottom:10px; gap:16px">
-      <div class="box"><div class="id">2021</div><p>Ships queued outside Los Angeles. Prices spiked.</p></div>
-      <div class="box hot"><div class="id">2026</div><p>The NY Fed's pressure score is back above 1 (clearly stressed). Is this 2021 again?</p></div>
-      <div class="box"><div class="id">Why it matters</div><p>A port jam and a cost shock need different responses. Planners need to know which one they face.</p></div>
+    <div class="rowlab" style="font-size:24px; color:var(--teal); margin-bottom:12px">Global Supply Chain Resilience</div>
+    <div class="bars2">
+      <div class="brow"><span class="l">2021 peak</span><div class="track"><div class="bar" style="width:96.3%">4.43</div><div class="one" style="left:21.7%"></div></div></div>
+      <div class="brow hot"><span class="l">2026 peak</span><div class="track"><div class="bar" style="width:39.3%">1.81</div><div class="one" style="left:21.7%"></div></div></div>
     </div>
-    <div class="label" style="margin-bottom:10px">Four questions, one team</div>
-    <div class="crew-qs">
-      <div class="box"><div class="id">Q1 &middot; Jason</div><p><strong>Pressure.</strong> How big is it now next to past disruptions?</p></div>
-      <div class="box"><div class="id">Q2 &middot; Paven</div><p><strong>Lanes.</strong> Does cargo switch routes, and which way?</p></div>
-      <div class="box"><div class="id">Q3 &middot; Supriya</div><p><strong>Ports.</strong> Which ports were hit, and where do they stand now?</p></div>
-      <div class="box hot"><div class="id">Q4 &middot; Raul</div><p><strong>Synthesis.</strong> Which disruption causes which pattern, and what is 2026?</p></div>
+    <p class="note">NY Fed pressure score. Dashed line = 1, clearly stressed.</p>
+    <p class="q">Is the crisis over, or is <span>a new one starting?</span></p>
+    <p class="sub">For operations and supply chain managers</p>
+    <div class="chips">
+      <div class="card"><div class="a">Jason</div><div class="b t">Pressure</div><div class="b">compare over time</div></div>
+      <div class="card"><div class="a">Paven</div><div class="b t">Lanes</div><div class="b">compare routes</div></div>
+      <div class="card"><div class="a">Supriya</div><div class="b t">Ports</div><div class="b">find the hit ports</div></div>
+      <div class="card hot"><div class="a">Raul</div><div class="b t">Answer</div><div class="b">compare episodes</div></div>
     </div>
   </div>
   <aside class="notes">
-    <p>RAUL (about 37s): "Everyone remembers 2021: ships stuck outside Los Angeles, prices through the roof. In 2026 the New York Fed's pressure score is back above one, which means clearly stressed. So our business question is: is the supply chain crisis over, or is a new one starting? It matters because a port jam and a cost shock need different responses. We split it into four questions. Jason asks how much pressure there is compared with past disruptions. Paven asks whether cargo changes routes. Supriya asks which ports got hit. I pull the answer together."</p>
+    <p>RAUL (about 45s): "Good morning. We are Jason, Paven, Supriya, and Raul. Our project is global supply chain resilience. In 2021 the New York Fed's pressure score peaked at 4.43. This year it peaked at 1.81, and a score of one is clearly stressed. So our question, for operations and supply chain managers, is: is the crisis over, or is a new one starting? A port jam and a cost shock need different responses. We split it into four questions. Jason: how much pressure, compared with past disruptions. Paven: does cargo change routes. Supriya: which ports got hit. I pull the answer together."</p>
   </aside>
 </section>
 
-<!-- ======================= 03 DATA AND DEFINITIONS ======================= -->
-<section class="data">
-  <div class="manifest"><span class="no">03 / 06</span><span>DATA-AND-DEFINITIONS</span></div>
+<!-- ======================= 02 DATA AND PREPARATION ======================= -->
+<section class="data v v2">
+  <div class="manifest"><span class="no">02 / 04</span><span>DATA-AND-PREPARATION</span></div>
   <div class="stage">
-    <h2 style="font-size:1.5em; margin-bottom:0.4em">Three sources, <em>four terms</em> to know</h2>
-    <div class="cols-2x2" style="gap:12px 18px">
-      <div class="box"><div class="id">Pressure score &middot; NY Fed</div><p><strong>0 is an average month. 1 is clearly stressed.</strong> One global score per month, 2019 to Sep 2026.</p></div>
-      <div class="box lane-blue"><div class="id">Route share &middot; US Customs records</div><p><strong>Percent of China's container imports</strong> (by value) that land at West Coast ports versus East and Gulf ports. 3-month average.</p></div>
-      <div class="box lane-orange"><div class="id">Loaded imports index &middot; BTS</div><p><strong>Containers arriving at a port, compared with that port's own 2019 average (= 100).</strong> 3-month average. Below 100 means fewer than in 2019.</p></div>
-      <div class="box hot"><div class="id">Ships waiting &middot; BTS</div><p><strong>Ships waiting for a berth.</strong> Counted only for Los Angeles-Long Beach, Savannah, and all other ports together, from Jul 2021.</p></div>
+    <h2 class="ttl">Three sources, <em>one monthly timeline</em></h2>
+    <div class="three">
+      <div class="card"><div class="a">NY Fed</div><div class="b">pressure score</div></div>
+      <div class="card"><div class="a">US Customs</div><div class="b">route share</div></div>
+      <div class="card"><div class="a">BTS</div><div class="b">port volume</div></div>
     </div>
-    <p class="read" style="font-size:0.5em; color:var(--ink); margin-top:14px"><b>Notes</b>BTS is the Bureau of Transportation Statistics. A drop in loaded imports is not the same as congestion: the 2023 slump also reflects weaker import demand.</p>
+    <div class="rowlab" style="margin-top:14px">Preparation</div>
+    <div class="steps">
+      <div class="card"><div class="n">1</div><div class="a">Monthly, from 2019</div></div><div class="arr">&#9654;</div>
+      <div class="card"><div class="n">2</div><div class="a">Weeks into months</div></div><div class="arr">&#9654;</div>
+      <div class="card"><div class="n">3</div><div class="a">3-month smoothing</div></div><div class="arr">&#9654;</div>
+      <div class="card"><div class="n">4</div><div class="a">Totals removed</div></div>
+    </div>
+    <div class="rowlab" style="margin-top:14px">Four terms</div>
+    <div class="terms">
+      <div class="card"><div class="a">Pressure</div><div class="b">0 = average<br>1 = stressed</div></div>
+      <div class="card"><div class="a">Route share</div><div class="b">% of China cargo</div></div>
+      <div class="card"><div class="a">Port index</div><div class="b">2019 = 100</div></div>
+      <div class="card"><div class="a">Ships waiting</div><div class="b">for a berth</div></div>
+    </div>
+    <div class="caution"><svg viewBox="0 0 44 44"><path d="M22 4 L41 38 H3z" fill="none" stroke="#ff6b35" stroke-width="3"/><path d="M22 16v11M22 31v3" stroke="#ff6b35" stroke-width="3"/></svg><span>Fewer imports is not the same as congestion.</span></div>
   </div>
   <aside class="notes">
-    <p>RAUL (about 42s): "Three real datasets, four terms. The pressure score, from the New York Fed: zero is an average month, one is clearly stressed. Route share, from US Customs port records: the percent of China's container cargo value that lands at West Coast ports versus East and Gulf ports. The loaded imports index, from the Transportation Department: containers arriving at a port compared with that port's own 2019 average, set to 100. And ships waiting for a berth, counted only for Los Angeles-Long Beach, Savannah, and all other ports together. One caution: fewer imports is not the same as congestion, because weaker demand shows up there too."</p>
+    <p>RAUL (about 55s): "Three real datasets: the New York Fed's pressure score, US Customs port records, and the Transportation Department's port counts. Preparation: we put everything on one monthly timeline from 2019, averaged weekly counts into months, smoothed over three months, and removed total rows so nothing counts twice. Four terms. Pressure score: zero is an average month, one is clearly stressed. Route share: the percent of China's container cargo value that lands at West Coast ports versus East and Gulf ports. Port index: containers arriving at a port compared with that port's own 2019 average, set to 100. And ships waiting for a berth, counted only for Los Angeles-Long Beach, Savannah, and all other ports together. One caution: fewer imports is not the same as congestion, because weaker demand shows up there too."</p>
   </aside>
 </section>
 
-<!-- ======================= 04 ROUTES AND EPISODES ======================= -->
-<section class="data">
-  <div class="manifest"><span class="no">04 / 06</span><span>ROUTES-AND-EPISODES</span></div>
+<!-- ======================= 03 ROUTES AND EPISODES ======================= -->
+<section class="data v v3">
+  <div class="manifest"><span class="no">03 / 04</span><span>ROUTES-AND-EPISODES</span></div>
   <div class="stage">
-    <h2 style="font-size:1.5em; margin-bottom:0.4em">Two routes, <em>four episodes</em></h2>
-    <div class="fig-grid" style="grid-template-columns: 1.15fr 1fr; gap: 26px;">
+    <h2 class="ttl">Two routes, <em>four episodes</em></h2>
+    <div class="grid">
+      <img class="map" src="assets/route_map.png" alt="Route map: Pacific-direct and Panama-dependent routes from China to US ports">
       <div>
-        <img class="fig" src="assets/route_map.png" alt="Route map: Pacific-direct and Panama-dependent routes from China to US ports">
-        <p class="caveat" style="margin-top:8px">Schematic. The long route is about 1.9 times the short one. China-origin cargo only: $439B in 2024, 13% of US goods imports. Mexico is #1 but moves mostly by truck and rail, so it cannot show a sea-route choice.</p>
-      </div>
-      <div class="points compact" style="gap:6px">
-        <div class="box hot"><div class="id">Episode 1 &middot; 2021 to 2022</div><p>West Coast port congestion</p></div>
-        <div class="box"><div class="id">Episode 2 &middot; Jun 2023 to May 2024</div><p>Panama Canal drought</p></div>
-        <div class="box"><div class="id">Episode 3 &middot; Nov 2023 to Dec 2024</div><p>Red Sea / Suez rerouting (overlaps episode 2)</p></div>
-        <div class="box hot"><div class="id">Episode 4 &middot; Jan to Sep 2026</div><p>Renewed 2026 pressure</p></div>
-        <div class="key" style="margin-top:6px; gap:14px; font-size:0.5em">
-          <span class="chip blue"><i></i>Pacific route</span>
-          <span class="chip orange"><i></i>Panama route</span>
+        <svg class="tl" viewBox="0 0 545 262" role="img" aria-label="Timeline 2019 to 2026 with four gray episode bars; Panama drought and Red Sea overlap"><rect x="324.2" y="86" width="39.1" height="70" fill="#eb6834" opacity="0.5"/><text x="134.2" y="26" text-anchor="start" font-size="26" font-weight="700" fill="#e9eff5" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif">Port jam</text><rect x="134.2" y="32" width="134.2" height="16" fill="#8a8984"/><text x="296.3" y="80" text-anchor="start" font-size="26" font-weight="700" fill="#e9eff5" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif">Panama drought</text><rect x="296.3" y="86" width="67.1" height="16" fill="#8a8984"/><text x="402.5" y="134" text-anchor="end" font-size="26" font-weight="700" fill="#e9eff5" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif">Red Sea rerouting</text><rect x="324.2" y="140" width="78.3" height="16" fill="#8a8984"/><text x="519.9" y="188" text-anchor="end" font-size="26" font-weight="700" fill="#e9eff5" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif">2026 pressure</text><rect x="469.6" y="194" width="50.3" height="16" fill="#8a8984"/><line x1="0" y1="222" x2="545" y2="222" stroke="#93a9be" stroke-width="2"/><line x1="0.0" y1="216" x2="0.0" y2="228" stroke="#93a9be" stroke-width="2"/><text x="0.0" y="254" text-anchor="start" font-size="22" fill="#93a9be" font-family="ui-monospace,Consolas,monospace">2019</text><line x1="67.1" y1="216" x2="67.1" y2="228" stroke="#93a9be" stroke-width="2"/><text x="67.1" y="254" text-anchor="start" font-size="22" fill="#93a9be" font-family="ui-monospace,Consolas,monospace">2020</text><line x1="134.2" y1="216" x2="134.2" y2="228" stroke="#93a9be" stroke-width="2"/><text x="134.2" y="254" text-anchor="start" font-size="22" fill="#93a9be" font-family="ui-monospace,Consolas,monospace">2021</text><line x1="201.2" y1="216" x2="201.2" y2="228" stroke="#93a9be" stroke-width="2"/><text x="201.2" y="254" text-anchor="start" font-size="22" fill="#93a9be" font-family="ui-monospace,Consolas,monospace">2022</text><line x1="268.3" y1="216" x2="268.3" y2="228" stroke="#93a9be" stroke-width="2"/><text x="268.3" y="254" text-anchor="start" font-size="22" fill="#93a9be" font-family="ui-monospace,Consolas,monospace">2023</text><line x1="335.4" y1="216" x2="335.4" y2="228" stroke="#93a9be" stroke-width="2"/><text x="335.4" y="254" text-anchor="start" font-size="22" fill="#93a9be" font-family="ui-monospace,Consolas,monospace">2024</text><line x1="402.5" y1="216" x2="402.5" y2="228" stroke="#93a9be" stroke-width="2"/><text x="402.5" y="254" text-anchor="start" font-size="22" fill="#93a9be" font-family="ui-monospace,Consolas,monospace">2025</text><line x1="469.6" y1="216" x2="469.6" y2="228" stroke="#93a9be" stroke-width="2"/><text x="469.6" y="254" text-anchor="start" font-size="22" fill="#93a9be" font-family="ui-monospace,Consolas,monospace">2026</text></svg>
+        <div class="key">
+          <span class="chip blue"><i></i>Pacific</span>
+          <span class="chip orange"><i></i>Panama</span>
           <span class="chip gray"><i></i>Episode</span>
         </div>
       </div>
     </div>
+    <p class="cap">Schematic. China only: $439B in 2024, 13% of US goods imports.</p>
   </div>
   <aside class="notes">
-    <p>RAUL (about 33s): "Cargo from China reaches the US two ways. Blue is the short way, straight across the Pacific to West Coast ports. Orange is the long way, through the Panama Canal to East and Gulf ports. We use China because it was the top source of US imports through 2022. We study four episodes: the 2021 port jam, the Panama drought, the Red Sea rerouting, and 2026. Two overlap. The colors never change: blue is Pacific, orange is Panama, gray is an episode."</p>
+    <p>RAUL (about 40s): "Cargo from China reaches the US two ways. Blue is the short way, straight across the Pacific to West Coast ports. Orange is the long way, through the Panama Canal to East and Gulf ports. We use China because it was the top source of US imports through 2022; Mexico is first now, but it moves mostly by truck and rail, so it cannot show a sea-route choice. On the right are our four episodes on one timeline: the 2021 port jam, the Panama drought, the Red Sea rerouting, and 2026. Panama and Red Sea overlap. The colors never change: blue is Pacific, orange is Panama, gray is an episode. Now the Tableau Story. Each view supports one task: compare over time, compare routes, find the hit ports, compare episodes. We each cover the question, the chart, and the design choices. Jason, pressure first."</p>
   </aside>
 </section>
 
-<!-- ======================= 05 HOW THE STORY WORKS ======================= -->
-<section class="data">
-  <div class="manifest"><span class="no">05 / 06</span><span>THE-STORY</span></div>
+<!-- ======================= 04 ANSWER, LIMITS, THANK YOU ======================= -->
+<section class="data v v4">
+  <div class="manifest"><span class="no">04 / 04</span><span>END-OF-MANIFEST</span></div>
   <div class="stage">
-    <h2 style="font-size:1.5em; margin-bottom:0.4em">Now the Tableau <em>Story</em>: five points</h2>
-    <div class="rows" style="gap:8px">
-      <div class="row" style="grid-template-columns: 300px 1fr; padding:8px 18px"><span class="k">1 &middot; Pressure &middot; Jason</span><span>2021 peaked; but there is still pressure.</span></div>
-      <div class="row" style="grid-template-columns: 300px 1fr; padding:8px 18px"><span class="k">2 &middot; Lanes &middot; Paven</span><span>Congestion moved cargo east.</span></div>
-      <div class="row" style="grid-template-columns: 300px 1fr; padding:8px 18px"><span class="k">3 &middot; Ports &middot; Supriya</span><span>West Coast ports slumped hardest.</span></div>
-      <div class="row" style="grid-template-columns: 300px 1fr; padding:8px 18px"><span class="k">4 &middot; Scorecard &middot; Raul</span><span>Port jams push cargo east. Chokepoints push it west.</span></div>
-      <div class="row now" style="grid-template-columns: 300px 1fr; padding:8px 18px"><span class="k">5 &middot; Summary &middot; Raul</span><span>2026 is a cost shock with clear ports.</span></div>
+    <div class="lab">Our answer</div>
+    <p class="ans">A different crisis: 2021 was a <span>port jam</span>, 2026 is a <span>cost shock</span></p>
+    <div class="lims">
+      <div class="lim"><svg viewBox="0 0 56 56"><g fill="#ff6b35"><circle cx="14" cy="16" r="5"/><circle cx="30" cy="16" r="5"/><circle cx="14" cy="34" r="5"/></g><g fill="none" stroke="#ff6b35" stroke-width="3" stroke-dasharray="3 4"><circle cx="30" cy="34" r="5"/><circle cx="44" cy="16" r="5"/><circle cx="44" cy="34" r="5"/></g></svg><span>Small sample, not proof</span></div>
+      <div class="lim"><svg viewBox="0 0 56 56"><g fill="none" stroke="#ff6b35" stroke-width="3"><rect x="4" y="12" width="32" height="14"/><rect x="20" y="30" width="32" height="14"/></g><rect x="20" y="12" width="16" height="32" fill="#ff6b35" opacity="0.28"/></svg><span>Two episodes overlap</span></div>
+      <div class="lim"><svg viewBox="0 0 56 56"><g fill="none" stroke="#ff6b35" stroke-width="3"><circle cx="28" cy="28" r="18"/></g><circle cx="28" cy="28" r="7" fill="#ff6b35"/><g stroke="#ff6b35" stroke-width="3"><path d="M28 2v8M28 46v8M2 28h8M46 28h8"/></g></svg><span>China-origin data only</span></div>
     </div>
-    <div class="link-row" style="max-width: 46em; margin-top:14px; padding:8px 20px; grid-template-columns:190px 1fr"><span class="label">Tableau Public</span><a href="https://public.tableau.com/views/SupplyChainResilience-Team/Story">public.tableau.com/views/SupplyChainResilience-Team/Story</a></div>
-    <p class="read" style="margin-top:10px"><b>Same in every view</b>Blue is the Pacific route, orange is the Panama route, gray bands are the four episodes.</p>
+    <p class="small"><b>Untested theory:</b> Middle East war and tariffs. <b>Next:</b> a second origin country.</p>
+    <div class="end">
+      <p class="thanks">Thank you. <span>Questions?</span></p>
+      <div class="qrs">
+        <div class="qr"><div class="box2"><svg viewBox="0 0 41 41" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg" class="segno"><path fill="#fcfcfb" d="M0 0h41v41h-41z"/><path class="qrline" stroke="#0a1f33" d="M2 2.5h7m1 0h3m1 0h1m1 0h1m2 0h1m1 0h2m1 0h2m1 0h2m3 0h7m-37 1h1m5 0h1m1 0h3m2 0h3m1 0h3m1 0h5m2 0h1m1 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m1 0h3m1 0h3m4 0h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m3 0h4m1 0h1m1 0h1m3 0h1m1 0h3m4 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h4m4 0h1m3 0h2m1 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m2 0h2m1 0h2m1 0h1m4 0h1m1 0h2m2 0h1m1 0h1m1 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-28 1h1m5 0h4m3 0h4m1 0h2m-29 1h1m2 0h10m1 0h1m6 0h2m1 0h1m3 0h2m2 0h1m1 0h3m-36 1h3m1 0h1m1 0h1m3 0h1m1 0h1m2 0h1m1 0h1m2 0h1m2 0h1m1 0h2m3 0h2m1 0h2m-35 1h2m1 0h1m1 0h2m1 0h2m1 0h6m1 0h6m1 0h9m1 0h1m-33 1h1m2 0h3m4 0h1m1 0h2m1 0h2m2 0h2m1 0h1m2 0h3m1 0h4m-37 1h5m1 0h1m3 0h3m2 0h2m3 0h1m1 0h3m2 0h2m1 0h1m2 0h1m2 0h1m-37 1h3m1 0h1m2 0h1m2 0h4m1 0h2m3 0h2m1 0h1m2 0h2m1 0h1m2 0h2m1 0h2m-37 1h2m1 0h4m1 0h9m1 0h3m3 0h1m1 0h2m1 0h1m2 0h5m-34 1h2m2 0h2m2 0h3m2 0h1m2 0h5m3 0h2m2 0h1m1 0h2m-33 1h1m3 0h1m1 0h1m1 0h2m1 0h2m2 0h2m2 0h2m1 0h1m2 0h1m2 0h1m3 0h1m-34 1h1m1 0h1m1 0h1m1 0h1m1 0h4m4 0h1m3 0h4m1 0h2m1 0h1m1 0h1m1 0h2m-32 1h1m1 0h2m1 0h1m1 0h2m4 0h4m3 0h1m2 0h3m1 0h1m1 0h1m1 0h1m1 0h1m-37 1h3m1 0h2m1 0h1m2 0h2m3 0h2m1 0h3m1 0h1m1 0h3m1 0h4m1 0h1m2 0h1m-34 1h1m2 0h4m2 0h3m1 0h2m1 0h2m2 0h2m1 0h7m-32 1h2m8 0h5m1 0h1m1 0h1m3 0h2m1 0h2m4 0h1m1 0h1m-35 1h5m1 0h3m2 0h1m3 0h2m4 0h1m1 0h1m1 0h7m1 0h1m2 0h1m-37 1h2m1 0h1m7 0h1m1 0h1m1 0h2m1 0h3m2 0h1m2 0h1m1 0h1m2 0h4m1 0h1m-36 1h2m2 0h3m1 0h1m1 0h5m1 0h1m1 0h5m6 0h2m3 0h1m-36 1h2m1 0h3m2 0h4m2 0h1m3 0h2m2 0h2m4 0h1m3 0h1m-33 1h2m1 0h1m2 0h5m1 0h1m1 0h2m2 0h1m5 0h4m2 0h2m3 0h2m-37 1h1m1 0h1m1 0h2m1 0h1m2 0h1m5 0h1m1 0h2m2 0h3m1 0h1m4 0h1m1 0h4m-37 1h1m1 0h3m1 0h1m2 0h3m2 0h2m3 0h1m2 0h2m1 0h1m2 0h9m-29 1h1m1 0h2m5 0h6m5 0h1m3 0h1m1 0h2m-36 1h7m1 0h1m1 0h6m1 0h3m3 0h1m1 0h1m2 0h1m1 0h1m1 0h1m3 0h1m-37 1h1m5 0h1m1 0h1m4 0h2m4 0h1m1 0h1m2 0h5m3 0h1m2 0h2m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h2m1 0h1m1 0h4m4 0h7m3 0h1m-37 1h1m1 0h3m1 0h1m1 0h2m1 0h2m4 0h1m2 0h4m2 0h1m1 0h3m5 0h1m-37 1h1m1 0h3m1 0h1m4 0h1m1 0h1m3 0h1m3 0h1m1 0h1m4 0h2m2 0h1m3 0h1m-37 1h1m5 0h1m2 0h4m2 0h1m1 0h2m7 0h1m3 0h1m1 0h5m-37 1h7m1 0h3m8 0h2m3 0h1m2 0h2m1 0h2m1 0h1m2 0h1"/></svg></div><div class="t">Tableau Story</div></div>
+        <div class="qr"><div class="box2"><svg viewBox="0 0 37 37" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg" class="segno"><path fill="#fcfcfb" d="M0 0h37v37h-37z"/><path class="qrline" stroke="#0a1f33" d="M2 2.5h7m3 0h1m1 0h1m4 0h1m3 0h2m3 0h7m-33 1h1m5 0h1m1 0h1m2 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m3 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m2 0h2m1 0h1m5 0h2m3 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m8 0h1m2 0h2m4 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m3 0h3m2 0h1m2 0h6m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m2 0h6m1 0h1m4 0h1m4 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h2m1 0h2m10 0h2m-25 1h1m5 0h1m1 0h2m2 0h4m1 0h1m1 0h1m5 0h2m2 0h3m-30 1h2m1 0h1m2 0h4m2 0h2m1 0h3m2 0h2m4 0h3m-31 1h4m1 0h2m2 0h4m2 0h1m2 0h1m2 0h1m2 0h1m1 0h1m1 0h1m1 0h2m-32 1h1m3 0h2m8 0h3m2 0h1m4 0h2m1 0h4m1 0h1m-32 1h1m1 0h5m2 0h1m1 0h3m1 0h1m2 0h2m4 0h2m4 0h2m-32 1h1m3 0h1m1 0h2m1 0h2m2 0h1m1 0h8m1 0h2m2 0h1m1 0h2m-33 1h1m1 0h1m1 0h4m1 0h1m10 0h1m1 0h1m2 0h2m1 0h2m1 0h1m-32 1h3m1 0h1m3 0h4m1 0h3m2 0h3m1 0h1m2 0h1m2 0h1m1 0h1m1 0h1m-32 1h1m3 0h2m2 0h2m3 0h1m5 0h1m1 0h4m1 0h2m3 0h1m-32 1h1m2 0h2m1 0h1m2 0h1m5 0h2m2 0h1m2 0h1m2 0h1m2 0h4m-32 1h2m1 0h12m3 0h1m1 0h4m1 0h2m1 0h2m1 0h1m-32 1h1m2 0h1m2 0h2m2 0h2m5 0h3m5 0h1m1 0h3m1 0h1m-31 1h1m3 0h2m1 0h1m2 0h2m1 0h2m1 0h2m2 0h1m1 0h1m3 0h2m-30 1h1m1 0h1m5 0h4m1 0h1m2 0h1m1 0h2m2 0h4m1 0h3m-30 1h1m2 0h2m1 0h1m6 0h6m1 0h1m4 0h1m3 0h1m1 0h1m-32 1h1m1 0h1m1 0h2m2 0h2m1 0h1m1 0h2m5 0h1m1 0h1m2 0h2m1 0h5m-33 1h4m2 0h1m1 0h1m3 0h1m1 0h3m3 0h1m2 0h7m2 0h1m-25 1h9m1 0h2m1 0h1m1 0h2m3 0h1m1 0h3m-33 1h7m3 0h1m4 0h1m2 0h1m1 0h5m1 0h1m1 0h1m1 0h2m-32 1h1m5 0h1m4 0h1m1 0h1m4 0h1m3 0h3m3 0h5m-33 1h1m1 0h3m1 0h1m3 0h2m1 0h2m3 0h2m2 0h1m1 0h6m-30 1h1m1 0h3m1 0h1m2 0h1m2 0h2m2 0h4m1 0h5m1 0h2m1 0h3m-33 1h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h2m1 0h1m2 0h1m3 0h1m1 0h1m1 0h2m2 0h2m-33 1h1m5 0h1m3 0h4m1 0h2m5 0h2m1 0h1m1 0h4m-31 1h7m1 0h1m1 0h1m1 0h1m4 0h1m1 0h1m2 0h1m1 0h2m1 0h1m3 0h1"/></svg></div><div class="t">Repo</div></div>
+      </div>
+    </div>
   </div>
   <aside class="notes">
-    <p>RAUL (about 14s): "Now the Tableau Story. Each of us takes one view and covers three things: the question it answers, how the chart answers it, and the design choices that make it easy to read. Jason, pressure first."</p>
-  </aside>
-</section>
-
-<!-- ======================= 08 LIMITS, CONCLUSION, THANK YOU ======================= -->
-<section class="data">
-  <div class="manifest"><span class="no">06 / 06</span><span>END-OF-MANIFEST</span></div>
-  <div class="stage">
-    <h2 style="font-size:1.35em; margin-bottom:0.3em">What we can and <em>cannot say</em></h2>
-    <div class="cols-3" style="margin-bottom:10px">
-      <div class="limit"><svg class="hz" viewBox="0 0 44 44"><path d="M22 4 L41 38 H3z" fill="none" stroke="#ff6b35" stroke-width="3"/><path d="M22 16v11M22 31v3" stroke="#ff6b35" stroke-width="3"/></svg><p>Four disruptions is a small sample: a pattern, not proof</p></div>
-      <div class="limit"><svg class="hz" viewBox="0 0 44 44"><path d="M22 4 L41 38 H3z" fill="none" stroke="#ff6b35" stroke-width="3"/><path d="M22 16v11M22 31v3" stroke="#ff6b35" stroke-width="3"/></svg><p>Two of the four overlap in time</p></div>
-      <div class="limit"><svg class="hz" viewBox="0 0 44 44"><path d="M22 4 L41 38 H3z" fill="none" stroke="#ff6b35" stroke-width="3"/><path d="M22 16v11M22 31v3" stroke="#ff6b35" stroke-width="3"/></svg><p>Trade data is China only (about 8% of US imports in 2026)</p></div>
-    </div>
-    <p class="callout" style="font-size:0.62em; margin-bottom:8px">The crisis is not over, but it is a different crisis. 2021 was a port jam: pressure, freight costs and ships waiting all spiked, and cargo moved east. 2026 is a cost shock: pressure and freight rates are up, ports are clear, and cargo is leaning west.</p>
-    <p class="read" style="font-size:0.5em; margin-bottom:10px"><b>Our theory (not tested in our data)</b>Outside reporting ties 2026 pressure to the Middle East war, which raised fuel costs and lengthened routes, while tariffs cut China's cargo, so ships are not queuing.</p>
-    <p class="read" style="font-size:0.5em; margin-bottom:14px"><b>Next</b>Repeat this for a second origin country.</p>
-    <p class="thanks" style="font-size:1.25em; margin:0 0 0.25em">Thank you. <span>Questions?</span></p>
-    <div class="link-row" style="max-width: 34em; padding:6px 20px; font-size:0.56em; grid-template-columns:150px 1fr"><span class="label">Tableau Story</span><a href="https://public.tableau.com/views/SupplyChainResilience-Team/Story">public.tableau.com/views/SupplyChainResilience-Team/Story</a></div>
-    <div class="link-row" style="max-width: 34em; padding:6px 20px; margin-top:6px; font-size:0.56em; grid-template-columns:150px 1fr"><span class="label">Repo &middot; public</span><a href="https://github.com/RaulSolaNavarro/cis9655-supply-chain">github.com/RaulSolaNavarro/cis9655-supply-chain</a></div>
-  </div>
-  <aside class="notes">
-    <p>RAUL (about 33s): "Three limits. Four episodes is a small sample, so this is a pattern, not proof. Two of them overlap. And our trade data is China only, about 8 percent of US goods imports this year. So our answer: the crisis is not over, but it is a different crisis. 2021 was a port jam. 2026 is a cost shock. Outside reporting points to the Middle East war and tariffs, a theory we did not test. Thank you. We are happy to take questions."</p>
+    <p>RAUL (about 35s): "Our answer: the crisis is not over, but it is a different crisis. 2021 was a port jam: pressure, freight costs and ships waiting all spiked, and cargo moved east. 2026 is a cost shock: pressure and freight rates are up, ports are clear, and cargo is leaning west. Three limits. Four episodes is a small sample, so this is a pattern, not proof. Two of them overlap. And our trade data is China only, about 8 percent of US goods imports this year. Outside reporting points to the Middle East war and tariffs, a theory we did not test. Next, we would repeat this for a second origin country. Thank you. We are happy to take questions. The QR codes open the Tableau Story and our repo."</p>
   </aside>
 </section>
 
@@ -441,7 +469,7 @@
     center: false,
     controls: true,
     progress: true,
-    slideNumber: false,        // each slide carries its own "NN / 08" manifest number
+    slideNumber: false,        // each slide carries its own "NN / 04" manifest number
     transition: "slide",
     backgroundTransition: "none",
     pdfMaxPagesPerSlide: 1,    // print: open with ?view=print, then browser Print -> Save as PDF

@@ -226,7 +226,7 @@ Each of us presents our own view of the Tableau Story. For every view, cover thr
 
 > "Last, the summary. The pressure and lane timelines are stacked on the same dates, so you can scan down any month. Three takeaways: 2021, extreme pressure and cargo moved east. 2023 to 2024, chokepoints, low pressure, cargo moved west. 2026, a cost shock, not a port jam. Back to the deck for our answer."
 
-**Do:** point at the three takeaways as you read them. Switch back to the deck tab and put up slide 6.
+**Do:** point at the three takeaways as you read them. Switch back to the deck tab and put up slide 4 (answer and limits).
 
 **Design decisions, and why (for follow-up questions)**
 
