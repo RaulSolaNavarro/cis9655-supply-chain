@@ -1,10 +1,10 @@
-# Final presentation script (v5: a 4-slide visual deck, each teammate presents a Tableau view)
+# Final presentation script (v6: a 3-slide visual deck, each teammate presents a Tableau view)
 
-**Format:** 7 minutes talking, 3 minutes Q&A. Raul presents the deck (question, data and preparation, routes and episodes, with the hand-off spoken on slide 3). Then Jason, Paven, Supriya and Raul each present their own part of the Tableau Story. Raul comes back to the deck for the closing slide 4. Everyone attends both sessions (Dec 1 on Zoom, Dec 3 in person).
+**Format:** 7 minutes talking, 3 minutes Q&A. Raul presents the deck (question, owners and data on slide 1; audience, routes, China and episodes on slide 2, with the hand-off spoken at the end of slide 2). Then Jason, Paven, Supriya and Raul each present their own part of the Tableau Story. Raul comes back to the deck for the closing slide 3. Everyone attends both sessions (Dec 1 on Zoom, Dec 3 in person).
 
-**Plan:** about 6:54 spoken, which leaves about 0:06 for clicks and hand-offs. Pace is about 150 words a minute. About 59% of the talk (4:04) is inside Tableau, above the course's "at least half" requirement. Practice once with a timer. If you run long, cut in this order: the "Four terms" sentences on slide 2 down to the ones you use most, the last sentence of Story 3, the "We each cover..." sentence on slide 3. **Never cut** the preparation sentence or the congestion caution on slide 2, or the three limits on slide 4. The grading rubric scores data preparation and limitations directly. The slides carry about 40 words each in large type, so say the detail out loud rather than reading it off the screen.
+**Plan:** about 6:12 spoken, which leaves about 0:48 for clicks and hand-offs. Pace is about 150 words a minute. About 66% of the talk (4:04) is inside Tableau, above the course's "at least half" requirement. Practice once with a timer. If you run long, cut in this order: the task sentence at the end of slide 2 ("Each view supports one task..."), the last sentence of Story 3, the China share numbers on slide 2. **Never cut** the preparation sentence at the end of slide 1 or the three limits on slide 3. The grading rubric scores data preparation and limitations directly. Slide 1 is the busiest slide: do not read the cards aloud, say the question for each owner and let the audience read source and prep.
 
-**Who speaks:** Raul (slides 1 to 3, Stories 4 and 5, slide 4), Jason (Story 1), Paven (Story 2), Supriya (Story 3).
+**Who speaks:** Raul (slides 1 and 2, Stories 4 and 5, slide 3), Jason (Story 1), Paven (Story 2), Supriya (Story 3).
 
 **Each Story part covers three things, in this order:** (1) the **analytical question** the view answers, (2) **how the visualization answers it**, (3) the **design decisions** that make it effective. The full detail for each person, with numbers and likely questions, is in [`story_speaker_notes.md`](story_speaker_notes.md).
 
@@ -12,15 +12,14 @@
 
 | Part | Speaker | Time | Running total |
 |---|---|---|---|
-| Slide 1: The question (with audience and owners) | Raul | 0:40 | 0:40 |
-| Slide 2: Data, preparation and terms | Raul | 0:52 | 1:32 |
-| Slide 3: Routes and episodes, plus hand-off to the Story | Raul | 0:45 | 2:17 |
-| Story 1: Pressure | Jason | 0:54 | 3:11 |
-| Story 2: Lanes | Paven | 0:50 | 4:01 |
-| Story 3: Ports | Supriya | 1:05 | 5:06 |
-| Story 4: Scorecard | Raul | 0:53 | 5:59 |
-| Story 5: Summary | Raul | 0:22 | 6:21 |
-| Slide 4: Answer, limits, thanks | Raul | 0:33 | 6:54 |
+| Slide 1: Question, owners, sources, key terms, preparation | Raul | 0:45 | 0:45 |
+| Slide 2: Audience, routes, China, episodes, plus hand-off to the Story | Raul | 0:50 | 1:35 |
+| Story 1: Pressure | Jason | 0:54 | 2:29 |
+| Story 2: Lanes | Paven | 0:50 | 3:19 |
+| Story 3: Ports | Supriya | 1:05 | 4:24 |
+| Story 4: Scorecard | Raul | 0:53 | 5:17 |
+| Story 5: Summary | Raul | 0:22 | 5:39 |
+| Slide 3: Answer, limits, thanks | Raul | 0:33 | 6:12 |
 
 **Rules for the whole talk (the course is Data Visualization, so the charts are the stars):**
 
@@ -34,35 +33,27 @@
 
 # Part 1: The deck (Raul)
 
-## Slide 1: The question
-**Speaker: Raul** (about 40s, 100 words)
+## Slide 1: The question, the owners, the data
+**Speaker: Raul** (about 45s, 107 words)
 
-**On screen:** The project title, two bars (2021 peak 4.43, 2026 peak 1.81 on the pressure score, with a dashed line at 1), the question "Is the crisis over, or is a new one starting?", the audience line, and four owner cards with each person's task.
+**On screen:** The headline "Are we in a supply chain crisis?", two bars (Dec 2021 at 4.43, May 2026 at 1.81 on the pressure score, with a marker at 1), and four cards, one per owner. Each card has the question, the source, the key term, and the preparation step: Jason, "How big is it now next to past disruptions?" (NY Fed; Pressure score index (27 variables)); Paven, "Does cargo switch routes?" (US Customs, China only; Route share: % of cargo value by coast); Supriya, "How are ports impacted?" (BTS; Imports index (2019 = 100); ships waiting); Raul, "Do disruptions follow a pattern?" (All three; Episode: a disruption window).
+
+**Do:** Do not read the cards. Say each owner's question and let the audience read source and prep. Keep the preparation sentence at the end.
 
 **Say:**
-> "Good morning. We are Jason, Paven, Supriya, and Raul. Our project is global supply chain resilience. In 2021 the New York Fed's pressure score peaked at 4.43. This year it peaked at 1.81, and a score of one is clearly stressed. So our question, for operations and supply chain managers, is: is the crisis over, or is a new one starting? A port jam and a cost shock need different responses. We split it into four questions. Jason: how much pressure, compared with past disruptions. Paven: does cargo change routes. Supriya: which ports got hit. I pull the answer together."
+> "Good morning. We are Jason, Paven, Supriya, and Raul, and our project is global supply chain resilience. The New York Fed's pressure score peaked at 4.43 in 2021 and at 1.81 this year, and one is clearly stressed. So: is the crisis over, or is a new one starting? Four questions. Jason: how big is the pressure now? Paven: does cargo switch routes, using US Customs records for China only? Supriya: which ports were hit, using Transportation Department data? And me: which disruption causes which pattern. Everything is monthly from 2019, with weekly counts averaged into months, three-month smoothing, and total rows removed so nothing counts twice."
 
 ---
 
-## Slide 2: Data and preparation
-**Speaker: Raul** (about 52s, 131 words)
+## Slide 2: Audience, routes, China, episodes (then the hand-off)
+**Speaker: Raul** (about 50s, 128 words)
 
-**On screen:** Three sources (NY Fed, US Customs, BTS) flowing into four preparation steps, then four terms with their anchor numbers (0 = average, 1 = stressed, 2019 = 100). One orange callout: "Fewer imports is not the same as congestion."
+**On screen:** The "Built for" strip ("A VP of Supply Chain, deciding whether to diversify lanes or suppliers."), the route map, the China callout ("13% → 8%", China's share of US goods imports, "2024 vs 2026"), the color key ("Pacific-Direct" in blue, "Panama-Dependent" in orange), and a 2019 to 2026 timeline with the four episodes as gray bars.
 
-**Say:**
-> "Three real datasets: the New York Fed's pressure score, US Customs port records, and the Transportation Department's port counts. Preparation: we put everything on one monthly timeline from 2019, averaged weekly counts into months, smoothed over three months, and removed total rows so nothing counts twice. Four terms. Pressure score: zero is an average month, one is clearly stressed. Route share: the percent of China's container cargo value that lands at West Coast ports versus East and Gulf ports. Port index: containers arriving at a port compared with that port's own 2019 average, set to 100. And ships waiting for a berth, counted only for Los Angeles-Long Beach, Savannah, and all other ports together. One caution: fewer imports is not the same as congestion, because weaker demand shows up there too."
-
----
-
-## Slide 3: Routes and episodes (then the hand-off)
-**Speaker: Raul** (about 45s, 111 words)
-
-**On screen:** The route map, a 2019 to 2026 timeline with the four episodes as gray bars (Panama and Red Sea overlap), and the color key.
-
-**Do:** On the last sentence ("Jason, pressure first"), switch to the browser tab with the Tableau Public Story (already open on point 1). Keep the deck tab open for slide 4.
+**Do:** On the last sentence ("Jason, pressure first"), switch to the browser tab with the Tableau Public Story (already open on point 1). Keep the deck tab open for slide 3.
 
 **Say:**
-> "Cargo from China reaches the US two ways. Blue is the short way, straight across the Pacific to West Coast ports. Orange is the long way, through the Panama Canal to East and Gulf ports. On the right are our four episodes on one timeline: the 2021 port jam, the Panama drought, the Red Sea rerouting, and 2026. Panama and Red Sea overlap. The colors never change: blue is Pacific, orange is Panama, gray is an episode. Now the Tableau Story. Each view supports one task: compare over time, compare routes, find the hit ports, compare episodes. We each cover the question, the chart, and the design choices. Jason, pressure first."
+> "This is for a VP of Supply Chain or Sourcing at a mid-market retailer or manufacturer, deciding whether to diversify lanes or suppliers. Cargo from China reaches the US two ways: blue, straight across the Pacific to West Coast ports, or orange, through the Panama Canal to East and Gulf ports, almost twice as far. China was 13 percent of US goods imports in 2024 and is about 8 percent now, and it is our only origin. Below are the four episodes: the port jam, the Panama drought, the Red Sea rerouting, and 2026. Panama and Red Sea overlap. Blue is Pacific, orange is Panama, gray is an episode. Now the Tableau Story. Each view supports one task: compare over time, routes, hit ports, episodes. Jason, pressure first."
 
 ---
 
@@ -113,7 +104,7 @@ Each story point has a headline in the box at the top. Raul clicks to the next p
 ## Story 5: Summary (Raul). Headline: "2026 is a cost shock with clear ports."
 **Speaker: Raul** (about 22s, 54 words)
 
-**Do:** Point at the three takeaways on the right as you read them. Then switch back to the deck tab (slide 4).
+**Do:** Point at the three takeaways on the right as you read them. Then switch back to the deck tab (slide 3).
 
 **Say:**
 > "Last, the summary. The pressure and lane timelines are stacked on the same dates, so you can scan down any month. Three takeaways: 2021, extreme pressure and cargo moved east. 2023 to 2024, chokepoints, low pressure, cargo moved west. 2026, a cost shock, not a port jam. Back to the deck for our answer."
@@ -122,7 +113,7 @@ Each story point has a headline in the box at the top. Raul clicks to the next p
 
 # Part 3: Close (Raul)
 
-## Slide 4: Answer, limits, thanks
+## Slide 3: Answer, limits, thanks
 **Speaker: Raul** (about 33s, 80 words)
 
 **On screen:** The answer as one sentence, three limits (small sample, two episodes overlap, China only), the untested theory and next step, "Thank you. Questions?", and QR codes for the Tableau Story and the repo.
@@ -137,8 +128,8 @@ Each story point has a headline in the box at the top. Raul clicks to the next p
 - **2020 spike (3.47 in April 2020):** the pandemic demand shock, not one of our four freight disruptions. It is annotated on the chart so nobody wonders.
 - **Why no Mexico:** about 90% of its trade moves by truck and rail, so it cannot show a sea-route choice.
 - **Oct 2025 gap on the ships chart:** the Transportation Department reported no data that month, and the chart labels it.
-- **Why China:** it was the top source of US imports through 2022, and its cargo reaches the US by sea through both routes. We say "China only" on slide 4 and in the limits. (Mexico is first now, but about 90% of its trade moves by truck and rail, so it cannot show a sea-route choice.)
-- **Backup slides B1 to B4** in the web deck (stacked strips, shipping price scatter, port volume small multiples, glossary). Do not open them unless asked. QR codes on slide 4 open the Tableau Story and the repo for anyone who wants to follow along.
+- **Why China:** it was the top source of US imports through 2022, and its cargo reaches the US by sea through both routes. We say "China only" on slides 1 and 2 and in the limits on slide 3. (Mexico is first now, but about 90% of its trade moves by truck and rail, so it cannot show a sea-route choice.)
+- **Backup slides B1 to B4** in the web deck (stacked strips, shipping price scatter, port volume small multiples, glossary). Do not open them unless asked. QR codes on slide 3 open the Tableau Story and the repo for anyone who wants to follow along.
 
 ## In-person and Zoom checklist
 
@@ -150,7 +141,7 @@ Each story point has a headline in the box at the top. Raul clicks to the next p
 - [ ] **Second fallback:** the file `tableau/team/Supply Chain Resilience - Team.twbx` open in Tableau Public Desktop on the driver's laptop.
 - [ ] **Speaker notes:** press **S** in the web deck to open the notes window on the laptop, and drag the main slide to the projector. The deck notes are Raul's lines. Jason, Paven and Supriya use their sections of `story_speaker_notes.md`.
 - [ ] Everyone has read `story_speaker_notes.md`, `qa_prep_sheet.md` and `plain_english_faq.md`. Any of us may get any question.
-- [ ] Time yourselves once out loud before the session. Target 6:54.
+- [ ] Time yourselves once out loud before the session. Target 6:12.
 
 ## What the rubric scores, and where we cover it
 
@@ -158,10 +149,10 @@ The final project is 500 points: pitch 100 (team), analysis and design 300 (team
 
 | Rubric item (points) | Where it shows up |
 |---|---|
-| Analytical questions and tasks (40) | Slide 1 (question, audience, four owners and their tasks) and the task named for each view in the slide 3 hand-off |
-| Data preparation and integrity (40) | The preparation steps and sentence on slide 2; `data/DATA_DEFINITIONS.md`; the EDA notebook in `eda/` |
+| Analytical questions and tasks (40) | Slide 1 (question and the four owners' questions), slide 2 (audience), and the task named for each view in the slide 2 hand-off |
+| Data preparation and integrity (40) | The preparation row on each slide 1 card and the preparation sentence; `data/DATA_DEFINITIONS.md`; the EDA notebook in `eda/` |
 | Visualization selection and encoding (80) | The "how the chart answers it" part of every Story view |
 | Visual design and usability (60) | The "design choices" part of every Story view; one color key throughout |
-| Findings and analytical story (50) | Story 5 and slide 4 (the answer) |
-| Critical evaluation and limitations (30) | The congestion caution on slide 2; the three limits and untested theory on slide 4 |
+| Findings and analytical story (50) | Story 5 and slide 3 (the answer) |
+| Critical evaluation and limitations (30) | The three limits and untested theory on slide 3 |
 | Individual: understanding, design rationale, interpretation, contribution, responses (100) | Each person's Story part, plus `qa_prep_sheet.md` for any question. A peer evaluation follows the presentations, so each of us should be able to say in one sentence what we built. |

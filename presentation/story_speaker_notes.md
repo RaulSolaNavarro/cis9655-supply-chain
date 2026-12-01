@@ -218,7 +218,7 @@ Each of us presents our own view of the Tableau Story. For every view, cover thr
 
 **The three things to cover**
 
-- **Analytical question:** Is the crisis over, or is a new one starting? This is the answer to our business question.
+- **Analytical question:** Are we in a supply chain crisis? Is the 2021 crisis over, or is a new one starting? This is the answer to our business question.
 - **How the view answers it:** The two timelines are on the same dates, so reading straight down any month shows pressure and cargo route together. 2021: pressure spikes while orange rises. 2026: pressure is up again while orange falls and ports stay clear.
 - **Design decisions:** see the list below.
 
@@ -226,7 +226,7 @@ Each of us presents our own view of the Tableau Story. For every view, cover thr
 
 > "Last, the summary. The pressure and lane timelines are stacked on the same dates, so you can scan down any month. Three takeaways: 2021, extreme pressure and cargo moved east. 2023 to 2024, chokepoints, low pressure, cargo moved west. 2026, a cost shock, not a port jam. Back to the deck for our answer."
 
-**Do:** point at the three takeaways as you read them. Switch back to the deck tab and put up slide 4 (answer and limits).
+**Do:** point at the three takeaways as you read them. Switch back to the deck tab and put up slide 3 (answer and limits).
 
 **Design decisions, and why (for follow-up questions)**
 

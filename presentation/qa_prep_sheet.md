@@ -10,7 +10,7 @@ Questions can go to **any** of us, and everyone should be able to answer about t
 
 ## 1. The project in 30 seconds
 
-**Question:** Is the supply-chain crisis over, or is a new one starting? **Method:** we compare four disruption episodes (the 2021 to 2022 West Coast port jam, the 2023 to 2024 Panama Canal drought, the 2023 to 2024 Red Sea rerouting, and the 2026 pressure) on three measures: how stressed the global system was, whether China-origin cargo changed routes, and whether ships piled up at ports. **Answer:** the crisis is not over, but it is a different one. 2021 was a port jam: pressure, ships waiting and freight costs spiked, and cargo moved east. 2026 is a cost shock: pressure is up, ports are clear, and cargo is leaning west. This is a pattern from four episodes, not proof.
+**Question:** Are we in a supply chain crisis? Is the 2021 crisis over, or is a new one starting? **Method:** we compare four disruption episodes (the 2021 to 2022 West Coast port jam, the 2023 to 2024 Panama Canal drought, the 2023 to 2024 Red Sea rerouting, and the 2026 pressure) on three measures: how stressed the global system was, whether China-origin cargo changed routes, and whether ships piled up at ports. **Answer:** the crisis is not over, but it is a different one. 2021 was a port jam: pressure, ships waiting and freight costs spiked, and cargo moved east. 2026 is a cost shock: pressure is up, ports are clear, and cargo is leaning west. This is a pattern from four episodes, not proof.
 
 ---
 
